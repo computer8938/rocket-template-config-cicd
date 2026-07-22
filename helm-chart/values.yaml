@@ -3,7 +3,7 @@ replicaCount: 2
 image:
   repository: computer8938/cicd-lab-app
   # 이 tag 값을 Jenkins 파이프라인이 빌드마다 자동 갱신합니다 (GitOps)
-  tag: "latest"
+  tag: "1"
   pullPolicy: IfNotPresent
 
 service:
