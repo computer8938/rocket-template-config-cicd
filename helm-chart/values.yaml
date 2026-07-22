@@ -1,0 +1,25 @@
+replicaCount: 2
+
+image:
+  repository: computer8938/cicd-lab-app
+  # 이 tag 값을 Jenkins 파이프라인이 빌드마다 자동 갱신합니다 (GitOps)
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 80
+  targetPort: 8080
+
+ingress:
+  enabled: true
+  className: nginx
+  host: cicd-lab.local
+
+resources:
+  requests:
+    cpu: "100m"
+    memory: "128Mi"
+  limits:
+    cpu: "500m"
+    memory: "256Mi"

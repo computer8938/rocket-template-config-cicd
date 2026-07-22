@@ -1,0 +1,6 @@
+apiVersion: v2
+name: cicd-lab-app
+description: CI/CD lab 샘플 앱 Helm 차트 (ArgoCD 감시 대상)
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
